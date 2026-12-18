@@ -100,7 +100,7 @@ jobs:
           Rscript -e 'pkgbuild::compile_dll(debug = FALSE)'
           echo "LIBPRQLR_PATH=$(pwd)/src/rust/target/${{ steps.rust-target.outputs.TARGET }}/release/libprqlr.a" >>$GITHUB_ENV
 
-      - uses: r-lib/actions/check-r-package@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05 # v2.14.0
+      - uses: r-lib/actions/check-r-package@1e03434f9fdf4224c0fdecbfa86c12cc9505979a # v2.14.1
         env:
           LIBPRQLR_BUILD: "false"
           NOT_CRAN: "false"
